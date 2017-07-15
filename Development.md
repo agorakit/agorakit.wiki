@@ -6,7 +6,7 @@ $ php artisan serve
 ```
 The install will be available to localhost:8000
 
-## Option 2 : Simplest installation using Vagrant, for development purposes
+## Option 2 : Using Vagrant, for development purposes
 
 To use vagrant, you need to install : [Virtual Box](https://www.virtualbox.org/wiki/Downloads) and [Vagrant](https://www.virtualbox.org/wiki/Downloads).
 
