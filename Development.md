@@ -38,10 +38,13 @@ In order to test, you need to have an existing testing database. Just create an 
 
 Before comiting code, you should either write more tests (in this case you deserve a cookie). Or at least check that you didn't break anything by simply typing
 
-`phpunit`
+`./phpunit`
 
 ...in the root of your project.
 
 No error should appear (provided that you have everything correctly set up.
 
 We use travisci to run all those tests on commit so it will be done automatically for you at some point :-)
+
+## Writing tests
+Don't hesitate to write tests. We favor well defined tasks an end user would really accomplish, like registering, creating an account, posting, uploading, etc... It has served us very well in the past to spot errors and it really mirrors real use cases. Although we are open to other kind of tests as well...
