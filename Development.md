@@ -32,7 +32,7 @@ You must add the "domains" for your Nginx sites to the hosts file on your machin
 
 
 ## Testing your code
-Agorakit provides some tests sing the laravel testing framework. 
+Agorakit is tested using the laravel testing framework. 
 
 In order to test, you need to have an existing testing database. Just create an additional empty DB, for instance agorakit_testing and check in the phpunit.xml file that everything matches.
 
