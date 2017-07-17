@@ -28,9 +28,20 @@ http://192.168.10.12/
 
 #### Modifying your hosts file
 
-You must add the "domains" for your Nginx sites to the hosts file on your machine. The hosts file will redirect requests for your Homestead sites into your Homestead machine. On Mac and Linux, this file is located at /etc/hosts. On Windows, it is located at C:\Windows\System32\drivers\etc\hosts. The lines you add to this file will look like the following:
+You must add the "domains" for your Nginx sites to the hosts file on your machine. The hosts file will redirect requests for your Homestead sites into your Homestead machine. On Mac and Linux, this file is located at /etc/hosts. On Windows, it is located at C:\Windows\System32\drivers\etc\hosts.
 
-````
-192.168.10.12  loc.participer.toutautrechose.be
-192.168.10.12  loc.deelnemen.hardbovenhard.be
-````
+
+## Testing your code
+Agorakit provides some tests sing the laravel testing framework. 
+
+In order to test, you need to have an existing testing database. Just create an additional empty DB, for instance agorakit_testing and check in the phpunit.xml file that everything matches.
+
+Before comiting code, you should either write more tests (in this case you deserve a cookie). Or at least check that you didn't break anything by simply typing
+
+`phpunit`
+
+...in the root of your project.
+
+No error should appear (provided that you have everything correctly set up.
+
+We use travisci to run all those tests on commit so it will be done automatically for you at some point :-)
