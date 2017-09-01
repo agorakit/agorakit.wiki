@@ -10,11 +10,17 @@ They offer a free 100mb hosting account that you can upgrade at anytime to a pai
 - Use it to connect to your account (or use your favorite ssh client)
 Now comes the interesting part :-)
 
+
 cd www
+
 git clone https://github.com/philippejadin/agorakit.git --depth 1
+
 cd agorakit
+
 composer install
+
 cp .env.exemple .env
+
 editor .env
 
 
