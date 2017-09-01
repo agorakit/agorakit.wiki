@@ -6,4 +6,18 @@ They offer a free 100mb hosting account that you can upgrade at anytime to a pai
 - Create an account there
 - Connect to the admin pannel
 - Enable ssh for your user on this page: https://admin.alwaysdata.com/ssh/
-- On the same page, there is a link to the web based
+- On the same page, there is a link to the web based ssh client. 
+- Use it to connect to your account (or use your favorite ssh client)
+Now comes the interesting part :-)
+
+cd www
+git clone https://github.com/philippejadin/agorakit.git --depth 1
+cd agorakit
+composer install
+cp .env.exemple .env
+editor .env
+
+
+TO BE CONTINUED
+
+
