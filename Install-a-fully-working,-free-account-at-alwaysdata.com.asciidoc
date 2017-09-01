@@ -1,5 +1,6 @@
-In progress
-Alwaysdata is my favorite hosting provider for years. 
+Alwaysdata is my favorite hosting provider for years. Based in France, they really understand what developers need.
+
+They offer a free 100mb hosting account that you can upgrade at anytime to a paid account, if you need more space. This is the currently the easiest way to have a fully working agorakit install for testing and for real work.
 
 - Go to alwaysdata.com
 - Create an account there
