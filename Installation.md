@@ -8,14 +8,15 @@ You need a good webhosting provider that provides the following :
 - git
 - the ability to run cron jobs
 
-All those features together are are hard to find, so people are obliged to use a VPS and setup everything themselves. This is a riskier proposal. I successfully installed everything at alwaysdata.com and your millage may vary at other places. I'd be very interested to list here other laravel friendly hosters.
+All those features together are are hard to find, so people are obliged to use a VPS and setup everything themselves. This is a riskier proposal because you need to manage security, updates and everything.
+
 
 ## Installation
 
-Currently, you need to know how to install a laravel application. This is perfectly standard and documented. You need composer up and running.
+Currently, you need to know how to install a Laravel application. This is perfectly standard and documented. You need composer up and running.
 
 ### Clone the repository
-`$ git clone https://github.com/philippejadin/Mobilizator.git`
+`$ git clone https://github.com/philippejadin/Agorakit.git`
 
 
 ### Create and edit the configuration file from the example provided
@@ -55,7 +56,6 @@ MAIL_FROM=admin@localhost // from email adress used when sending admin emails
 MAIL_FROM_NAME=Agorakit // name of sender of admin emails
 MAIL_NOREPLY=noreply@localhost // no reply adress for service messages
 
-YANDEX_TRANSLATOR_KEY=null // if you translate using the built in translation UI, Yandex can provide auto translate services. Create a key there if you need it.
 ```
 
 
