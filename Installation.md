@@ -2,13 +2,13 @@
 
 You need a good webhosting provider that provides the following :
 
-- php 5.6 or newer (7+ recomended)
+- php 7+
 - mysql
 - composer
 - git
 - the ability to run cron jobs
 
-All those features together are are hard to find, so people are obliged to use a VPS and setup everything themselves. This is a riskier proposal because you need to manage security, updates and everything.
+All those features together are hard to find, so people are obliged to use a VPS and setup everything themselves. This is a riskier proposal. I will soon propose a managed hosting solution as a way to support the project. Contact me if you are interested.
 
 
 ## Installation
@@ -16,7 +16,7 @@ All those features together are are hard to find, so people are obliged to use a
 Currently, you need to know how to install a Laravel application. This is perfectly standard and documented. You need composer up and running.
 
 ### Clone the repository
-`$ git clone https://github.com/philippejadin/Agorakit.git`
+`$ git clone https://github.com/philippejadin/agorakit.git`
 
 
 ### Create and edit the configuration file from the example provided
@@ -70,4 +70,10 @@ MAIL_NOREPLY=noreply@localhost // no reply adress for service messages
 
 ### Setup your web server
 Then setup your web server to serve the /public directory. This is very important, since you don't want to expose the rest of the directories (for example you DON'T want to expose your .env file!)
+
+### Setup a cron job
+Read the related wiki page
+
+### Every now and then, update
+Read the related wiki page
  
