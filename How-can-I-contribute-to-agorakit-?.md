@@ -1,0 +1,25 @@
+# You'd like to contribute to agorakit? Thank you !
+
+There are tons of way to contribute, everything is highly appreciated.
+
+## Communication & support
+- Talk about the project to people who might need it
+- Install it for non technical users/friends/groups
+- Help on the translations / add new translations
+- Write end users documentation
+- Support existing users (I'm considering the creation of a support forum using... agorakit, let me know what you think)
+- Send me an email if you use the tool or are considering it. I love feedback! (info (at) agorakit.org)
+
+## Dev laravel/php/html/css/js
+- You are a backend developer with experience of the Laravel framework: add new features, fix bug, write tests, document everything. I happily accept pull requests if the pass unit tests and follow the project philosophy
+- You are a frontend developer with experience of the Laravel framework: the current UI is not pretty, make it brilliant. Fix UX as you see fit. I happily accept pull requests if the pass unit tests and follow the project philosophy. We don't want the project to become a one page app powered by the latest "à la mode" js framework.
+- If you have some time to give to this project, there are already some issues to fix (see. https://github.com/philippejadin/agorakit/issues ). Whether you have one hour per day or one hour per month, help is really appreciated! And remember, "talk is silver, code is gold" :-)
+
+## Financial support
+- Consider donating to help me work on it (check https://agorakit.org or use this https://www.paypal.me/philippejadin)
+- Help me find ways to support financially the project (sponsorship, public subsidies, etc.)
+- Financial support is btw the key to offer a free hosted version in the future for those groups that can't afford to pay. This is high on my todo list
+
+All the work is open source (GPL) and will benefit every interested citizen initiative. We already have 100's of users who might benefit from your help.
+
+Please drop a line to info (at) agorakit.org if you are interested.
