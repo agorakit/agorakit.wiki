@@ -6,7 +6,9 @@ Once in a while, when I'm happy with the result of my work, I release a new vers
 Master is stable and always relates to the latest official/stable/you-name-it release.
 By cloning, you will by default use master which is fine for production.
 
-`git checkout master`
-`git pull origin master`
-`git merge dev`
-`git push origin master`
+```
+git checkout master
+git pull origin master
+git merge dev
+git push origin master
+```
