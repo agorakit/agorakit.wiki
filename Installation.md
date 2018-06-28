@@ -8,7 +8,7 @@ You need a good webhosting provider that provides the following :
 - git
 - the ability to run cron jobs
 
-All those features together are hard to find, so people are obliged to use a VPS and setup everything themselves. This is a riskier proposal. I will soon propose a managed hosting solution as a way to support the project. Contact me if you are interested.
+All those features together are hard to find, so people are obliged to use a VPS and setup everything themselves. This is a riskier proposal. I have been very successful on https://www.alwaysdata.com hosting.
 
 
 ## Installation
