@@ -1,4 +1,4 @@
-## Option 1 : Using php's built in server
+# Option 1 : Using php's built in server
 
 If you want to start a local server for development :
 ```
@@ -6,7 +6,19 @@ $ php artisan serve
 ```
 The install will be available to localhost:8000
 
-## Option 2 : Using Vagrant, for development purposes
+## Setup lamp on linux mint
+
+sudo apt-get install lamp-server^
+sudo apt install git
+sudo apt install php-mbstring
+sudo apt install php-curl
+sudo apt install php-dom
+curl -sS https://getcomposer.org/installer | php 
+sudo mv composer.phar /usr/local/bin/composer 
+sudo chmod +x /usr/local/bin/composer
+
+
+# Option 2 : Using Vagrant, for development purposes
 
 To use vagrant, you need to install : [Virtual Box](https://www.virtualbox.org/wiki/Downloads) and [Vagrant](https://www.virtualbox.org/wiki/Downloads).
 
@@ -48,3 +60,4 @@ We use travisci to run all those tests on commit so it will be done automaticall
 
 ## Writing tests
 Don't hesitate to write tests. We favor well defined tasks an end user would really accomplish, like registering, creating an account, posting, uploading, etc... It has served us very well in the past to spot errors and it really mirrors real use cases. Although we are open to other kind of tests as well...
+
