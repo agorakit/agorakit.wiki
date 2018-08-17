@@ -6,17 +6,7 @@ $ php artisan serve
 ```
 The install will be available to localhost:8000
 
-## Setup lamp on linux mint
-```
-sudo apt-get install lamp-server^
-sudo apt install git
-sudo apt install php-mbstring
-sudo apt install php-curl
-sudo apt install php-dom
-curl -sS https://getcomposer.org/installer | php 
-sudo mv composer.phar /usr/local/bin/composer 
-sudo chmod +x /usr/local/bin/composer
-```
+
 
 # Option 2 : Using Vagrant, for development purposes
 
