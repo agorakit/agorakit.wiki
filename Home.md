@@ -1,3 +1,3 @@
-Welcome to the Agorakit wiki!
+The Agorakit Wiki is deprecated and is being replaced by documentation inside the /docs directory.
 
-Here are the most up to date information on how to use the tool. Please send requests for more documentation and pull requests if you have enhancements.
+You can read the docs here : https://agorakit.readthedocs.io/en/latest/
